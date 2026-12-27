@@ -1,6 +1,50 @@
  <?php
 
 
+
+
+
+$words1 = [
+  'vostro',
+  67,
+  'essere',
+  'colle',
+  'mi',
+  'sempre',
+[
+  'oscura',
+  'era',
+  89,
+  [
+  'mezzo',
+   'E'
+  ],
+'ritrovai',
+'per'
+],
+'diritta'
+];
+
+$words2 = [
+  'elemento1' => 25.89,
+  'elemento2' => 'possa',
+  'elemento3' => [
+    'Virgilio',
+    'Favore',
+    'favore',
+    ['fortuna']
+  ],
+ 'fine' => '!'
+];
+
+$words1[]= "la";
+$words1[]= "a";
+
+$results = $words1[6][3][1] . " " . $words2['elemento2'] . " " . $words1[8] . " " . $words2['elemento3'][3][0] . " " . $words1[2] ." " . $words1[5] . " " . $words1[9] . " " . $words1[0] . " " . $words2['elemento3'][2] . " " . $words2['fine'] ." \n";
+
+echo $results;
+
+/* 
 $text1 = "Marco";
 $text2 = "hai";
 $text3 = "sete";
@@ -15,4 +59,4 @@ $text8 = "tutto";
 $textconcatenato = $text1 . " "  . $text2 . " " .  $text3 . $text4 . " "  . $text5 . " " . $text6 . " " .  $text7 . " " . $text8 . " \n";
 
 
-echo $textconcatenato;
+echo $textconcatenato; */
