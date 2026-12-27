@@ -1,6 +1,21 @@
  <?php
 
-$users = [
+$numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10 , 11 , 12];
+
+$counter = 0;
+$total = 0;
+
+
+foreach($numbers as $number){
+    if ($number % 2 == 0) {
+        $total += $number;
+        $counter++;
+        # code...
+    }
+}
+
+echo $total / $counter;
+/* $users = [
   ['name' => 'alessio', 'surname' => 'sepe', 'gender' => 'NB'],
   ['name' => 'Davide', 'surname' => 'perillo', 'gender' => 'NB'],
   ['name' => 'rossita', 'surname' => 'bucciero', 'gender' => 'F'],
@@ -23,7 +38,7 @@ foreach($users as $user){
     }else{
          echo "buongiorno  " . $user['name'] . " "  .  $user['surname'] . " \n"; 
     }
-}
+} */
 
 
 /* 
