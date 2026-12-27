@@ -1,8 +1,32 @@
  <?php
 
+$users = [
+  ['name' => 'alessio', 'surname' => 'sepe', 'gender' => 'NB'],
+  ['name' => 'Davide', 'surname' => 'perillo', 'gender' => 'NB'],
+  ['name' => 'rossita', 'surname' => 'bucciero', 'gender' => 'F'],
+  ['name' => 'Davide', 'surname' => 'Cariola', 'gender' => 'M'],
+  ['name' => 'Danilla', 'surname' => 'di domenico', 'gender' => 'F'],
+  ['name' => 'partorina', 'surname' => 'di domenico', 'gender' => 'M'],
+]; 
 
 
+foreach($users as $user){
+    if ($user['gender']== 'M') {
 
+    echo "buongiorno sig." . $user['name'] . " "  .  $user['surname'] . " \n"; 
+        # code...
+    }elseif ($user['gender']=='F') {
+
+        
+    echo "buongiorno sig.ra " . $user['name'] . " " . $user['surname'] . " \n"; 
+        # code...
+    }else{
+         echo "buongiorno  " . $user['name'] . " "  .  $user['surname'] . " \n"; 
+    }
+}
+
+
+/* 
 
 $words1 = [
   'vostro',
@@ -42,7 +66,7 @@ $words1[]= "a";
 
 $results = $words1[6][3][1] . " " . $words2['elemento2'] . " " . $words1[8] . " " . $words2['elemento3'][3][0] . " " . $words1[2] ." " . $words1[5] . " " . $words1[9] . " " . $words1[0] . " " . $words2['elemento3'][2] . " " . $words2['fine'] ." \n";
 
-echo $results;
+echo $results; */
 
 /* 
 $text1 = "Marco";
