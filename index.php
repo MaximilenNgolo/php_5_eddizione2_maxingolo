@@ -1,13 +1,18 @@
-<?php
+ <?php
 
 
-const INTERO = 24;
-const VIRGOLA = 2.4;
-const STRINGA = 'kolbe';
-const BOOLEANO = true;
+$text1 = "Marco";
+$text2 = "hai";
+$text3 = "sete";
+$text4 = "?";
+$text5 = "Perchè";
+$text6 = "$text2";
+$text7 = 'bevuto';
+$text8 = "tutto";
 
-var_dump(INTERO);
-var_dump(VIRGOLA);
-var_dump(STRINGA);
-var_dump(BOOLEANO);
 
+
+$textconcatenato = $text1 . " "  . $text2 . " " .  $text3 . $text4 . " "  . $text5 . " " . $text6 . " " .  $text7 . " " . $text8 . " \n";
+
+
+echo $textconcatenato;
